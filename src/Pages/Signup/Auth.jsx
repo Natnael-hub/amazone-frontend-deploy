@@ -1,5 +1,5 @@
 import React, { useContext, useState } from 'react'
-import classes from './signUp.module.Css'
+import classes from './signUp.module.css'
 import {Link, useNavigate, useLocation} from 'react-router-dom'
 import { auth } from '../../Utility/firbase'
 import {signInWithEmailAndPassword, createUserWithEmailAndPassword} from 'firebase/auth'
